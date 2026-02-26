@@ -1,0 +1,186 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Taj Mahal",
+      "category": "Historical",
+      "budget": 2500,
+      "about": "An eternal symbol of love located in Agra, built by Emperor Shah Jahan.",
+      "itinerary": {
+        "1_day": "Visit Taj Mahal, Agra Fort, and local markets.",
+        "2_day": "Day 1: Taj Mahal sunrise visit. Day 2: Explore Fatehpur Sikri.",
+        "3_day": "Day 1: Taj Mahal, Day 2: Agra Fort & Mehtab Bagh, Day 3: Fatehpur Sikri."
+      },
+      "image": "/images/tajmahal.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Jaipur",
+      "category": "Cultural",
+      "budget": 3000,
+      "about": "Known as the Pink City, Jaipur offers royal palaces and vibrant bazaars.",
+      "itinerary": {
+        "1_day": "Amber Fort and Hawa Mahal.",
+        "2_day": "Day 1: Amber Fort, Day 2: City Palace & Jantar Mantar.",
+        "3_day": "Day 1: Amber Fort, Day 2: Nahargarh Fort, Day 3: Local shopping."
+      },
+      "image": "/images/jaipur.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Kerala",
+      "category": "Nature",
+      "budget": 5000,
+      "about": "Famous for its backwaters, lush greenery, and serene beaches.",
+      "itinerary": {
+        "1_day": "Boat ride in Alleppey backwaters.",
+        "2_day": "Day 1: Munnar tea gardens, Day 2: Alleppey backwaters.",
+        "3_day": "Day 1: Kochi, Day 2: Munnar, Day 3: Alleppey."
+      },
+      "image": "/images/kerala.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Goa",
+      "category": "Beach",
+      "budget": 4500,
+      "about": "A perfect destination for beaches, nightlife, and seafood.",
+      "itinerary": {
+        "1_day": "Visit Baga and Calangute beaches.",
+        "2_day": "Day 1: North Goa, Day 2: South Goa.",
+        "3_day": "Day 1: Beaches, Day 2: Water sports, Day 3: Fort Aguada."
+      },
+      "image": "/images/goa.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Manali",
+      "category": "Hill Station",
+      "budget": 4000,
+      "about": "A scenic hill station famous for snow, adventure, and Solang Valley.",
+      "itinerary": {
+        "1_day": "Explore Mall Road and Hidimba Temple.",
+        "2_day": "Day 1: Solang Valley, Day 2: Rohtang Pass.",
+        "3_day": "Day 1: Solang, Day 2: Rohtang, Day 3: Naggar Castle."
+      },
+      "image": "/images/manali.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Ladakh",
+      "category": "Adventure",
+      "budget": 7000,
+      "about": "A land of high passes, monasteries, and breathtaking landscapes.",
+      "itinerary": {
+        "1_day": "Leh Palace and Shanti Stupa.",
+        "2_day": "Day 1: Leh city, Day 2: Nubra Valley.",
+        "3_day": "Day 1: Leh, Day 2: Pangong Lake, Day 3: Nubra."
+      },
+      "image": "/images/ladakh.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Varanasi",
+      "category": "Spiritual",
+      "budget": 2800,
+      "about": "The spiritual capital of India known for Ganga Aarti and ghats.",
+      "itinerary": {
+        "1_day": "Morning boat ride on Ganga.",
+        "2_day": "Day 1: Ganga Aarti, Day 2: Sarnath visit.",
+        "3_day": "Day 1: Temples, Day 2: Sarnath, Day 3: Shopping in local markets."
+      },
+      "image": "/images/varanasi.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Rishikesh",
+      "category": "Adventure",
+      "budget": 3200,
+      "about": "Yoga capital of the world, known for Ganga River and rafting.",
+      "itinerary": {
+        "1_day": "Lakshman Jhula and Parmarth Niketan.",
+        "2_day": "Day 1: River rafting, Day 2: Yoga session and temples.",
+        "3_day": "Day 1: Rafting, Day 2: Neer Waterfall, Day 3: Local cafes."
+      },
+      "image": "/images/rishikesh.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Amritsar",
+      "category": "Historical",
+      "budget": 3500,
+      "about": "Home to the Golden Temple and the spirit of Punjab.",
+      "itinerary": {
+        "1_day": "Golden Temple and Jallianwala Bagh.",
+        "2_day": "Day 1: Golden Temple, Day 2: Wagah Border ceremony.",
+        "3_day": "Day 1: Golden Temple, Day 2: Partition Museum, Day 3: Wagah Border."
+      },
+      "image": "/images/amritsar.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Mizoram",
+      "category": "Nature",
+      "budget": 5500,
+      "about": "A peaceful state filled with mountains, waterfalls, and culture.",
+      "itinerary": {
+        "1_day": "Visit Aizawl city and Durtlang Hills.",
+        "2_day": "Day 1: Aizawl, Day 2: Hmuifang village.",
+        "3_day": "Day 1: Aizawl, Day 2: Hmuifang, Day 3: Reiek Peak."
+      },
+      "image": "/images/mizoram.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Darjeeling",
+      "category": "Hill Station",
+      "budget": 3700,
+      "about": "Queen of the Hills, known for tea gardens and toy train.",
+      "itinerary": {
+        "1_day": "Tiger Hill sunrise and tea garden visit.",
+        "2_day": "Day 1: Tiger Hill, Day 2: Batasia Loop and Zoo.",
+        "3_day": "Day 1: Tea gardens, Day 2: Monasteries, Day 3: Local sightseeing."
+      },
+      "image": "/images/darjeeling.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Ooty",
+      "category": "Hill Station",
+      "budget": 4200,
+      "about": "A charming hill station in Tamil Nadu famous for its lake and gardens.",
+      "itinerary": {
+        "1_day": "Ooty Lake and Botanical Garden.",
+        "2_day": "Day 1: Lake, Day 2: Dodabetta Peak.",
+        "3_day": "Day 1: Gardens, Day 2: Peak, Day 3: Rose Garden."
+      },
+      "image": "/images/ooty.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Delhi",
+      "category": "Historical",
+      "budget": 2500,
+      "about": "The capital city of India blending old and new cultures.",
+      "itinerary": {
+        "1_day": "Red Fort and India Gate.",
+        "2_day": "Day 1: Qutub Minar, Day 2: Akshardham Temple.",
+        "3_day": "Day 1: India Gate, Day 2: Red Fort, Day 3: Chandni Chowk."
+      },
+      "image": "/images/delhi.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Mumbai",
+      "category": "City Life",
+      "budget": 3800,
+      "about": "The city of dreams, home to Bollywood and Marine Drive.",
+      "itinerary": {
+        "1_day": "Gateway of India and Marine Drive.",
+        "2_day": "Day 1: Colaba, Day 2: Juhu Beach and Bandra.",
+        "3_day": "Day 1: South Mumbai, Day 2: Juhu, Day 3: Film City tour."
+      },
+      "image": "/images/mumbai.jpg"
+    }
+  ]
+}
